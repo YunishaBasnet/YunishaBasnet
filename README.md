@@ -101,56 +101,52 @@ KPI Analysis, Trend Analysis, Data Visualization, Business Reporting
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### [GradGlow — Early Student Risk Prediction & Academic Intervention Platform](https://github.com/YunishaBasnet/GradGlow)
+### 🎓 [GradGlow — Student Risk Prediction Platform](https://github.com/YunishaBasnet/GradGlow)
 
-An end-to-end machine learning and predictive analytics platform 
-designed to identify academically at-risk students and support 
-proactive, data-driven academic interventions.
+An end-to-end predictive analytics platform designed to identify academically at-risk students and support early intervention.
 
-#### Key Contributions
+- Developed ETL and feature-engineering pipelines.
+- Implemented academic risk predictions at Weeks 4, 8, and 12.
+- Achieved 82.42% validation accuracy and 90.55% ROC-AUC with the Week 12 Gradient Boosting model.
+- Developed three role-specific dashboards.
 
-- Built an **ETL and feature-engineering pipeline** to extract, 
-  clean, validate, and consolidate assessment and engagement 
-  data into analysis-ready datasets.
+**Technologies:** Python, Pandas, scikit-learn, FastAPI, React, SQLite
 
-- Developed predictive models that generate academic risk 
-  predictions at **Week 4, Week 8, and Week 12**, categorizing 
-  students into Low, Medium, and High risk levels with 
-  contributing factors.
+### 📊 [Global AI Adoption & Workforce Impact](https://github.com/YunishaBasnet/global-ai-adoption-analysis)
 
-- Designed **three role-specific dashboards** for Students, 
-  Advisors, and Administrators to communicate analytical 
-  findings and recommended actions to non-technical users.
+An interactive Tableau dashboard analyzing AI adoption, workforce displacement, consumer trust, and revenue growth.
 
-- Engineered a FastAPI and SQLAlchemy backend with REST APIs 
-  supporting predictions, risk history, data uploads, messaging, 
-  and administration, secured using JWT authentication.
+- Analyzed 200 records across 10 countries and 10 industries.
+- Developed four dynamic KPIs and seven analytical views.
+- Implemented interactive filters and dynamic Top N rankings.
+- Published the dashboard on Tableau Public.
 
-#### Project Outcome
+**Technologies:** Tableau, Microsoft Excel, Tableau Public
 
-Developed a unified predictive analytics platform that converts 
-raw academic and engagement data into actionable risk indicators, 
-enabling earlier identification of at-risk students and supporting 
-timely academic intervention decisions.
+[View Interactive Dashboard](https://public.tableau.com/app/profile/yunisha.basnet/viz/Global_AI_Adoption_Workforce_Impact_Final/GlobalAIAdoptionWorkforceImpact)
 
-| Feature | Implementation |
-| --- | --- |
-| Prediction checkpoints | Week 4, Week 8, Week 12 |
-| Risk classification | Low, Medium, High |
-| User dashboards | Student, Advisor, Admin |
-| Data processing | ETL & Feature Engineering |
-| Machine learning | scikit-learn |
-| Backend | FastAPI & SQLAlchemy |
-| Database | SQLite |
-| Frontend | React |
-| Authentication | JWT |
+### 🚗 [Automotive Sales SQL Analysis](https://github.com/YunishaBasnet/automotive-sales-sql)
 
-**Tech Stack:** Python, Pandas, scikit-learn, FastAPI, React, 
-SQLAlchemy, SQLite, JWT, Git
+A relational database and business analytics project for an automotive dealership.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YunishaBasnet/GradGlow)
+- Designed a normalized relational database as part of a group project.
+- Developed SQL queries for sales performance and revenue analysis.
+- Applied joins, CTEs, window functions, subqueries, views, and triggers.
+
+**Technologies:** MySQL, SQL, Relational Database Design
+
+### 🤖 [Machine Learning Projects](https://github.com/YunishaBasnet/machine-learning-projects)
+
+A collection of supervised machine learning classification projects.
+
+- Breast Cancer Classification using K-Nearest Neighbors (KNN).
+- Handwritten Digit Recognition using Support Vector Machines (SVM).
+- Achieved 97.50% test accuracy in handwritten digit recognition.
+- Applied exploratory data analysis, cross-validation, hyperparameter tuning, and model evaluation.
+
+**Technologies:** Python, Pandas, NumPy, scikit-learn, Matplotlib, Jupyter Notebook
 
 ---
 
